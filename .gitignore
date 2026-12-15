@@ -1,0 +1,12 @@
+﻿# Rapports generes localement
+Rapport_*.csv
+Rapports/
+
+# Sauvegardes et fichiers temporaires
+*.bak
+*.tmp
+*.old
+Sauvegarde*/
+
+# Journaux
+*.log

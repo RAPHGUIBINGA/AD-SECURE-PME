@@ -1,0 +1,6 @@
+﻿"Date";"Identifiant";"Compte";"Priorite";"Alerte";"Recommandation"
+"13/12/2026 03:30:06";"4625";"utilisateur_test_02";"Faible";"Surveillance";"Echec de connexion. Surveiller les tentatives suivantes."
+"13/12/2026 03:31:23";"4625";"utilisateur_test_02";"Faible";"Surveillance";"Echec de connexion. Surveiller les tentatives suivantes."
+"13/12/2026 03:31:35";"4625";"utilisateur_test_02";"Faible";"Surveillance";"Echec de connexion. Surveiller les tentatives suivantes."
+"13/12/2026 03:31:44";"4625";"utilisateur_test_02";"Faible";"Surveillance";"Echec de connexion. Surveiller les tentatives suivantes."
+"13/12/2026 03:31:55";"4625";"utilisateur_test_02";"Elevee";"ALERTE";"Au moins 5 echecs en 15 minutes. Verifier l'origine des connexions."

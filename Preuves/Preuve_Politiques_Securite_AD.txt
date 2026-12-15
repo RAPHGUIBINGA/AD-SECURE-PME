@@ -1,0 +1,62 @@
+PREUVE DES POLITIQUES DE SECURITE ACTIVE DIRECTORY
+Date de collecte : (date masquee pour publication)
+Domaine : ad.lab
+Controleur de domaine : Controleur-de-domaine-laboratoire
+
+=== POLITIQUE DES MOTS DE PASSE ===
+
+
+MinPasswordLength           : 12
+PasswordHistoryCount        : 10
+MaxPasswordAge              : 90.00:00:00
+MinPasswordAge              : 1.00:00:00
+ComplexityEnabled           : True
+ReversibleEncryptionEnabled : False
+
+
+
+
+=== VERROUILLAGE DES COMPTES ===
+
+
+LockoutThreshold         : 5
+LockoutDuration          : 00:15:00
+LockoutObservationWindow : 00:15:00
+
+
+
+
+=== AUDIT WINDOWS ===
+Stratégie d'audit système
+
+Catégorie/Sous-catégorie                  Paramètre
+Ouverture/Fermeture de session
+  Ouvrir la session                       Succès et échec
+
+
+Stratégie d'audit système
+
+Catégorie/Sous-catégorie                  Paramètre
+Ouverture/Fermeture de session
+  Verrouillage du compte                  Réussite
+
+
+Stratégie d'audit système
+
+Catégorie/Sous-catégorie                  Paramètre
+Gestion des comptes
+  Gestion des comptes d'utilisateur       Succès et échec
+
+
+Stratégie d'audit système
+
+Catégorie/Sous-catégorie                  Paramètre
+Gestion des comptes
+  Gestion des groupes de sécurité         Succès et échec
+
+
+Stratégie d'audit système
+
+Catégorie/Sous-catégorie                  Paramètre
+Accès DS
+  Modification du service d'annuaire      Succès et échec
